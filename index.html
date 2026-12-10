@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="VEBHOST Cloud is building a new generation of cloud, hosting and digital infrastructure services from South Africa.">
+  <title>VEBHOST Cloud — Your Digital Infrastructure, Reimagined</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--line:rgba(180,205,235,.13);--text:#f4f8ff;--muted:#9aacc3;--cyan:#62d9f5;--blue:#5687ff;--green:#7de3bd;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--green))}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.11em}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#5d8aff,#4bd7e8);display:grid;place-items:center;color:#061322;font-size:21px;font-weight:950;box-shadow:0 8px 30px #4aa9ff35}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.27em;font-weight:650;margin-top:-3px}.navlinks{display:flex;gap:30px;align-items:center;color:#bdcbe0;font-size:13px}.navlinks a:hover{color:var(--cyan)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:9px;font-size:13px;font-weight:750;border:1px solid var(--line);transition:.2s}.navcta,.btn.primary{background:linear-gradient(110deg,#5b82ff,#45cde6);color:#061322;border:0}.btn:hover,.navcta:hover{transform:translateY(-2px);filter:brightness(1.08)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px}
+    .hero{position:relative;overflow:hidden;padding:105px 0 92px}.hero:before{content:"";position:absolute;width:660px;height:660px;right:-190px;top:-230px;border-radius:50%;background:radial-gradient(circle,#2b7dcb2c 0,transparent 68%);pointer-events:none}.hero:after{content:"";position:absolute;width:500px;height:500px;left:-320px;bottom:-340px;border-radius:50%;background:radial-gradient(circle,#26c7d31a 0,transparent 70%);pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #7de3bd18}.hero h1{font-size:clamp(43px,7vw,78px);line-height:1.04;letter-spacing:-.055em;max-width:820px;margin:24px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#85dfff 55%,#80e5c0);color:transparent;background-clip:text}.hero p{max-width:620px;color:var(--muted);font-size:17px;line-height:1.8;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{color:#e5efff;background:#ffffff08}.hero-note{display:flex;gap:24px;flex-wrap:wrap;margin-top:45px;color:#9eafc5;font-size:11px}.hero-note span{display:flex;align-items:center;gap:8px}.check{color:var(--green);font-weight:900}
+    .section{padding:82px 0}.section-head{max-width:690px;margin-bottom:35px}.kicker{color:var(--cyan);font-size:10px;letter-spacing:.2em;font-weight:850;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.04em;line-height:1.13;margin:12px 0}.section-head p,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{padding:25px;background:linear-gradient(145deg,#102138,#0b1929);border:1px solid var(--line);border-radius:14px;min-height:210px;transition:.22s}.service:hover{transform:translateY(-4px);border-color:#5acde75c}.ico{width:42px;height:42px;border:1px solid #69d7f438;background:#55cce512;border-radius:11px;display:grid;place-items:center;color:var(--cyan);font-size:19px}.service h3{font-size:17px;margin:19px 0 7px}.service p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}.service .status{font-size:10px;color:#9cacc1;margin-top:17px;display:block;letter-spacing:.04em}
+    .band{background:linear-gradient(120deg,#0e2035,#0c1929);border-block:1px solid var(--line)}.split{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.principles{display:grid;gap:13px}.principle{display:flex;gap:14px;padding:17px;border:1px solid var(--line);border-radius:12px;background:#ffffff04}.principle strong{display:block;font-size:14px}.principle small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.num{color:var(--cyan);font-size:12px;font-weight:850;padding-top:2px}
+    .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.phase{border-top:2px solid #5ccfe6;padding:19px 15px;background:#ffffff05;border-radius:0 0 10px 10px}.phase small{color:var(--cyan);font-size:10px;letter-spacing:.12em;font-weight:800}.phase h3{font-size:15px;margin:10px 0 7px}.phase p{font-size:12px;color:var(--muted);margin:0}
+    .cta{padding:48px;border:1px solid #5bcde63d;border-radius:18px;background:radial-gradient(ellipse at 100% 0,#276ab53b,transparent 55%),linear-gradient(130deg,#10243b,#0b1828);display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-size:clamp(26px,4vw,38px);margin:8px 0}.cta p{color:var(--muted);max-width:590px;margin:0}.footer{padding:38px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:#e9f2ff}.legalnote{margin-top:20px;max-width:850px;line-height:1.7;color:#71839a}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0a1727;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;z-index:5}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:30px}.roadmap{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:75px 0 65px}.hero p{font-size:15px}.section{padding:62px 0}.grid{grid-template-columns:1fr}.service{min-height:auto}.cta{padding:28px;align-items:flex-start;flex-direction:column}.roadmap{grid-template-columns:1fr 1fr}.hero-note{gap:12px;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="VEBHOST Cloud home"><span class="mark">V</span><span>VEBHOST<small>CLOUD TECHNOLOGIES</small></span></a>
+      <div class="navlinks" id="navlinks"><a href="#services">Services</a><a href="#vision">Our vision</a><a href="#roadmap">Roadmap</a><a href="#status">Launch status</a></div>
+      <a class="navcta" href="#roadmap">Explore the platform <span>↗</span></a>
+      <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow"><span class="pulse"></span> Building from South Africa</div>
+        <h1>Your digital world.<br><span class="gradient">One cloud. One platform.</span></h1>
+        <p>VEBHOST Cloud is building a new generation of cloud, hosting and digital infrastructure services — designed to help people and businesses build, connect and grow.</p>
+        <div class="actions"><a class="btn primary" href="#services">Discover our vision <span>→</span></a><a class="btn secondary" href="https://github.com/ntsakoerol5-hue/VEBHOST-Cloud" target="_blank" rel="noopener">View development <span>↗</span></a></div>
+        <div class="hero-note"><span><b class="check">✓</b> Independent technology vision</span><span><b class="check">✓</b> Built with ownership in mind</span><span><b class="check">✓</b> Starting lean, scaling responsibly</span></div>
+      </div>
+    </section>
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">The VEBHOST ecosystem</div><h2>More than hosting.<br>Infrastructure for what comes next.</h2><p>Our long-term plan brings essential digital services together under one platform. Each service will be introduced as it becomes operational and supportable.</p></div>
+        <div class="grid">
+          <article class="service"><div class="ico">⌘</div><h3>VEBHOST Domains</h3><p>Domain discovery, registration and renewal through authorised registrar partners as we establish the service.</p><span class="status">PLANNED SERVICE</span></article>
+          <article class="service"><div class="ico">▤</div><h3>VEBHOST Hosting</h3><p>Website hosting and deployment options for individuals, creators and growing businesses.</p><span class="status">PLANNED SERVICE</span></article>
+          <article class="service"><div class="ico">☁</div><h3>VEBHOST Cloud</h3><p>A path toward on-demand compute resources, virtual servers and cloud management tools.</p><span class="status">LONG-TERM DEVELOPMENT</span></article>
+          <article class="service"><div class="ico">▦</div><h3>VEBHOST Storage</h3><p>Secure file storage, backups and data-management solutions with reliability at the centre.</p><span class="status">PLANNED SERVICE</span></article>
+          <article class="service"><div class="ico">✉</div><h3>VEBHOST Email</h3><p>Professional business email and collaboration services for teams and organisations.</p><span class="status">PLANNED SERVICE</span></article>
+          <article class="service"><div class="ico">⬡</div><h3>VEBHOST Security</h3><p>Practical security foundations, account protection, monitoring and resilience across services.</p><span class="status">PLANNED SERVICE</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="section band" id="vision">
+      <div class="wrap split">
+        <div><div class="kicker">Our foundation</div><h2>Built on ownership.<br>Driven by possibility.</h2><p class="muted">We are taking a deliberate route: build the software and customer experience first, validate real demand, then grow the infrastructure step by step. We will be transparent about what is live, what is in development and what is still on the roadmap.</p></div>
+        <div class="principles">
+          <div class="principle"><span class="num">01</span><div><strong>Own the platform</strong><small>Develop our own brand, codebase, customer portal and service management tools.</small></div></div>
+          <div class="principle"><span class="num">02</span><div><strong>Earn trust through clarity</strong><small>Clear service descriptions, honest availability and transparent customer terms.</small></div></div>
+          <div class="principle"><span class="num">03</span><div><strong>Grow infrastructure responsibly</strong><small>Use suitable providers where needed while working toward greater infrastructure independence.</small></div></div>
+          <div class="principle"><span class="num">04</span><div><strong>Think beyond borders</strong><small>Start with the needs of South African customers and build for wider markets.</small></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="roadmap">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">The build plan</div><h2>One milestone at a time.</h2><p>A practical roadmap that turns the vision into a working business without pretending the infrastructure already exists.</p></div>
+        <div class="roadmap">
+          <div class="phase"><small>PHASE 01</small><h3>Digital foundation</h3><p>Brand website, documentation, source control and deployment.</p></div>
+          <div class="phase"><small>PHASE 02</small><h3>Customer platform</h3><p>Account system, customer dashboard, service catalogue and admin tools.</p></div>
+          <div class="phase"><small>PHASE 03</small><h3>Service operations</h3><p>Partner integrations, billing, support workflows and service provisioning.</p></div>
+          <div class="phase"><small>PHASE 04</small><h3>Infrastructure growth</h3><p>Expand into managed compute, storage, network and owned hardware over time.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="status">
+      <div class="wrap">
+        <div class="cta"><div><div class="kicker">The journey starts here</div><h2>VEBHOST is being built.</h2><p>This is the beginning of the platform. Service ordering, customer accounts, billing and production infrastructure will be introduced only after they are implemented, tested and ready.</p></div><a class="btn primary" href="https://github.com/ntsakoerol5-hue/VEBHOST-Cloud" target="_blank" rel="noopener">Follow the build <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><div class="footrow"><div><strong>VEBHOST CLOUD</strong><br>Independent cloud technology in the making.</div><div>South Africa · Built for a connected world</div><div>© <span id="year"></span> VEBHOST Cloud</div></div><p class="legalnote">VEBHOST Cloud is a developing project. The service names and capabilities on this website describe planned offerings and do not imply that domain registration, hosting, cloud compute, storage, email or security services are currently available for purchase. Availability, pricing, infrastructure and applicable registrations will be published when verified.</p></div></footer>
+  <script>
+    const menu=document.getElementById('menu');
+    const links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>

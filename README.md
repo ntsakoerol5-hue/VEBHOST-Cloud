@@ -26,7 +26,7 @@ The public website and portal are static HTML, CSS and JavaScript. Supabase prov
 
 ## Hosting status and limitations
 
-The first hosting path is a customer-operated GitHub Pages deployment. Customers copy the workflow template at .github/workflows/vebhost-pages.yml into their own repository and follow the hosting deployment guide at docs/hosting-deployment-guide.md. GitHub performs the deployment and controls its own service limits and terms. This is not yet VEBHOST-owned hosting infrastructure or one-click provisioning.
+The first hosting path is a customer-operated GitHub Pages deployment. Customers copy the workflow template at docs/templates/vebhost-pages.yml into their own repository and follow the hosting deployment guide at docs/hosting-deployment-guide.md. GitHub performs the deployment and controls its own service limits and terms. This is not yet VEBHOST-owned hosting infrastructure or one-click provisioning.
 
 Automated deployment directly from the VEBHOST portal requires a GitHub App or OAuth integration and secure server-side token handling. Do not request or store customer GitHub passwords or personal access tokens in the public frontend.
 

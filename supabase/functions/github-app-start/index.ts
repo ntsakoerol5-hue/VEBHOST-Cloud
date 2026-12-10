@@ -1,0 +1,24 @@
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const cors={ "Access-Control-Allow-Origin":Deno.env.get("VEBHOST_PORTAL_ORIGIN")??"https://ntsakoerol5-hue.github.io","Access-Control-Allow-Headers":"authorization, apikey, content-type","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json" };
+const json=(status:number,body:unknown)=>new Response(JSON.stringify(body),{status,headers:cors});
+Deno.serve(async(req)=>{
+ if(req.method==="OPTIONS")return new Response("ok",{headers:cors});
+ if(req.method!=="POST")return json(405,{error:"Method not allowed"});
+ const auth=req.headers.get("Authorization");
+ if(!auth?.startsWith("Bearer "))return json(401,{error:"Sign in to VEBHOST first."});
+ const url=Deno.env.get("SUPABASE_URL")!,anon=Deno.env.get("SUPABASE_ANON_KEY")!,service=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,slug=Deno.env.get("GITHUB_APP_SLUG");
+ if(!slug||!url||!anon||!service)return json(503,{error:"GitHub connection is not configured yet."});
+ const userClient=createClient(url,anon,{global:{headers:{Authorization:auth}}});
+ const {data:{user},error:userError}=await userClient.auth.getUser();
+ if(userError||!user)return json(401,{error:"Your VEBHOST session has expired. Sign in again."});
+ const bytes=crypto.getRandomValues(new Uint8Array(32));
+ const state=[...bytes].map(b=>b.toString(16).padStart(2,"0")).join("");
+ const digest=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(state));
+ const stateHash=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,"0")).join("");
+ const admin=createClient(url,service);
+ const {error}=await admin.from("github_app_pending_states").insert({state_hash:stateHash,customer_id:user.id,expires_at:new Date(Date.now()+600000).toISOString()});
+ if(error)return json(500,{error:"Could not start GitHub connection. Try again."});
+ const installUrl=new URL("https://github.com/apps/"+slug+"/installations/new");
+ installUrl.searchParams.set("state",state);
+ return json(200,{install_url:installUrl.toString()});
+});

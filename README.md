@@ -52,3 +52,8 @@ No VEBHOST domain is claimed or registered by this repository. Any proposed doma
 ## Licence
 
 No open-source licence has been applied yet. Unless a licence is added, all rights remain reserved by the copyright owner.
+
+
+## GitHub App integration foundation
+
+Server-side installation verification has been scaffolded in supabase/functions/github-app-start and github-app-complete, with database tables in supabase/github-app-migration.sql. Follow docs/github-app-setup.md to create the GitHub App, deploy the Edge Functions and configure secrets. The integration is not active until those owner-controlled setup steps are complete. The first milestone records a verified installation; repository selection and deployment automation are not yet enabled.

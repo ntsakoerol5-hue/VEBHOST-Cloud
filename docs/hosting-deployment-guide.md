@@ -5,7 +5,7 @@ This is the first self-service deployment path for VEBHOST Hosting. It uses the 
 ## What this provides
 
 - A repeatable GitHub Actions workflow for static websites.
-- Deployment when the customer pushes changes to the `main` branch.
+- Deployment when the customer pushes changes to the main branch.
 - A manual workflow run option.
 - A GitHub Pages URL managed by GitHub.
 
@@ -13,12 +13,12 @@ This is not VEBHOST-owned hosting infrastructure. GitHub operates the build and 
 
 ## Customer setup
 
-1. Confirm the repository contains a static website with an `index.html` file in its published folder.
-2. In the customer's repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-3. Copy [vebhost-pages.yml](../.github/workflows/vebhost-pages.yml) into the customer's repository at `.github/workflows/vebhost-pages.yml`.
-4. Ensure the default branch is `main`. If it differs, change the branch name in the workflow's `on.push.branches` list.
-5. Push the workflow file. Open the repository's **Actions** tab and watch **Deploy website to GitHub Pages**.
-6. When deployment completes, open **Settings → Pages** to find the published website URL.
+1. Confirm the repository contains a static website with an index.html file in its published folder.
+2. In the customer's repository, open Settings → Pages and set Build and deployment → Source to GitHub Actions.
+3. Copy the workflow template at [docs/templates/vebhost-pages.yml](templates/vebhost-pages.yml) into the customer's repository at .github/workflows/vebhost-pages.yml.
+4. Ensure the default branch is main. If it differs, change the branch name in the workflow's push branch list.
+5. Push the workflow file. Open the repository's Actions tab and watch Deploy website to GitHub Pages.
+6. When deployment completes, open Settings → Pages to find the published website URL.
 7. Return to the VEBHOST customer portal and contact VEBHOST support with the published URL so the hosting project record can be updated.
 
 ## Important limitations

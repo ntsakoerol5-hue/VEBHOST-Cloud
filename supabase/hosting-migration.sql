@@ -6,7 +6,7 @@ create table if not exists public.hosting_projects (
   id uuid primary key default gen_random_uuid(),
   customer_id uuid not null references auth.users(id) on delete restrict,
   project_name text not null check (char_length(project_name) between 2 and 100),
-  repository_url text not null check (repository_url ~ '^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$'),
+  repository_url text not null check (repository_url ~ '^https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$'),
   website_url text,
   status text not null default 'requested'
     check (status in ('requested','setup_required','live','paused','rejected')),
@@ -56,7 +56,7 @@ begin
   if char_length(v_name) not between 2 and 100 then
     raise exception 'Project name must be between 2 and 100 characters';
   end if;
-  if v_repo !~ '^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$' then
+  if v_repo !~ '^https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$' then
     raise exception 'Enter a valid public GitHub repository URL';
   end if;
 

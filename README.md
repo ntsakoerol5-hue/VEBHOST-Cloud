@@ -6,28 +6,37 @@ VEBHOST Cloud is an independent South African cloud technology project. This rep
 
 ## Current status
 
-The first milestone is the public-facing landing page. The service catalogue describes the long-term direction; it does not mean those services are currently available for purchase.
+The customer platform and first hosting onboarding workflow are development milestones. The catalogue describes the long-term direction; it does not mean every service is currently available for purchase.
 
-- [x] Initial brand website
-- [x] Responsive mobile and desktop layout
-- [x] Public development link
-- [ ] Customer accounts and portal
-- [ ] Administration console
-- [ ] Service catalogue and provisioning workflows
+- [x] Brand website and responsive layout
+- [x] Customer accounts and portal
+- [x] Administrator operations console
+- [x] Supabase database foundation and Row Level Security
+- [x] Hosting project submissions and customer status tracking
+- [x] Customer self-service GitHub Pages workflow template
+- [x] Hosting deployment guide
+- [ ] One-click GitHub App/OAuth integration from the VEBHOST portal
+- [ ] Production hosting infrastructure and operations
 - [ ] Billing, invoices and payment integrations
-- [ ] Production infrastructure and operations
+- [ ] Production support, backups, monitoring and service-level processes
 
 ## Technology
 
-The initial website is a dependency-free static HTML page. This keeps the first milestone lightweight and suitable for static hosting. The customer platform will be designed and implemented separately with security, data protection, operational reliability and maintainability in mind.
+The public website and portal are static HTML, CSS and JavaScript. Supabase provides the current authentication and database foundation. GitHub Pages is used for the VEBHOST public site and as an optional customer static-site deployment path.
+
+## Hosting status and limitations
+
+The first hosting path is a customer-operated GitHub Pages deployment. Customers copy the workflow template at .github/workflows/vebhost-pages.yml into their own repository and follow the hosting deployment guide at docs/hosting-deployment-guide.md. GitHub performs the deployment and controls its own service limits and terms. This is not yet VEBHOST-owned hosting infrastructure or one-click provisioning.
+
+Automated deployment directly from the VEBHOST portal requires a GitHub App or OAuth integration and secure server-side token handling. Do not request or store customer GitHub passwords or personal access tokens in the public frontend.
 
 ## Run locally
 
-Open `index.html` in a browser. No build step or package installation is required.
+Open index.html in a browser. No build step or package installation is required.
 
 ## Deployment
 
-The static site can be deployed using GitHub Pages or another static hosting provider. Production deployment should be enabled only after reviewing repository visibility, deployment settings and any required custom-domain configuration.
+The VEBHOST static site can be deployed using GitHub Pages. Production deployment should be enabled only after reviewing repository visibility, deployment settings and any required custom-domain configuration.
 
 ## Domain status
 
